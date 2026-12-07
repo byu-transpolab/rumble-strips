@@ -107,14 +107,3 @@ format:
     keep-tex: true
     top-level-division: section
     toc: false
-  trb-pdf:
-    keep-tex: true
-    top-level-division: section
-    toc: false
-    wordcount: 5155
-    tablecount: 4
-    include-in-header: 
-      text: |
-        \usepackage{siunitx}
-        \usepackage{tabularray}
-        \UseTblrLibrary{siunitx}
