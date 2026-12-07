@@ -1,0 +1,37 @@
+Reviewers' comments:
+
+Reviewer 1 Comments to Author: Good paper overall, but I do have a few comments for the authors to consider and address.
+1). Pages 4-5: I was initially confused by the use of "full lane" and "passing lane" in Table 1 since It wasn't until I saw Figure 2 that I better understood. But an explanation of these terms is lacking in the paper.
+2). Pages 4-5: I was also confused since we call the left lane of a two-lane, one way road the "passing lane" but the graphic in Figure 2 shows the right lane closed. Yet Table 1 says the "passing lane" was closed. It would be better to state that the right lane was closed to mitigate the possible varying uses of "passing lane" by your readers.
+3). Page 6 lines 6-10: Why didn't the authors obtain individual vehicle speeds at each site and then compute the mean, 85th percentile, and speed variance and look at differences? Why bin the data? I routinely use Wavetronix sensors and do not bin the data.
+4). Page 6 lines 30-42: Was the cumulative momentum used as a surrogate for traffic volume and percent trucks? I again have concerns the the actual speed of each vehicle was not used. The differences in vehicle speeds and classifications could have helped explain some of the site differences in your findings.
+5). Page 13 lines 3-6: While the condition of the strips may impact movement, since there was as strong relationship between site and displacement why didn't the authors consider traffic volume and percent trucks? We have found those two factors to significantly impact the movement of TPRS. Maybe these traffic characteristics were accounted for in the way the authors calculated the cumulative momentum, but I am not sure.
+6). Page 15 lines 1-10: Again I find it a bit odd that traffic volume and percent trucks is not mentioned in line 3.
+7). Page 15 lines 17-19. There it is! The first mention of traffic volume. However, I find it odd that it is mentioned in the conclusions but not in the paper itself. No where in the findings did the authors discuss the relationship between displacement and speed and volume; unless they are referring to the cumulative momentum stat. This is confusing to the reader.
+
+Reviewer 2 Comments to Author: In Table 1, how could the work zone limit not be recorded if the researchers were on site?
+
+In Figure 2, the passing lane is open, but the label says it is closed.
+
+This paper has a lot of shallow analysis. I would have preferred more detailed analysis of driver behavior and displacement, rather than both being described superficially.
+
+Cumulative momentum is not a useful measure for a transportation professional. I have no idea how to translate cumulative momentum into the factors that matter: number of vehicles and percentage of heavy vehicles.
+
+In this form I can not recommend publication of this paper. I would recommend reworking it in more detail.
+
+Reviewer 3 Comments to Author: This paper investigates two important gaps associated with TPRS with a sound methodology. However, some major concerns around the discussion and results interpretation needs to be addressed.
+1. The major concern in this paper is the claims made in the discussion section that do not entirely reflect the results shown in the paper. Example - the paper claims that there is no consistent relationship between speed and TPRS gaps. The results shows that the highest deviation of the 85th percentile speed difference when compared to no TPRS were recorded in 1:2 configuration.
+
+2. In Section 4, the authors note that "The observed change in speed between sites was larger than the variance within a site, implying that other variables related to the site may have had a greater impact on drivers' speed than the TPRS treatment." Speed variations are common when collecting data from different sites, rather than deriving such a conclusion, this can be addressed by a statistical models, or by analyzing the difference in speed when compared to no TPRS condition in each site.
+
+3. In Section 3.3, results are only discussed for motorcycles, the results for different spacing are not discussed.
+
+4. The methodology section needs more information. The authors have provided sufficient information on data collection, however, data analysis method including the modelling needs to be provided in detail.
+
+5. It is suggested to include the distance to the equipment distance in the schematic given in Figure 2.
+
+6. The discussion section refer to past literature, however, there are no references provided in this section.
+
+7. The results do not directly support the conclusions.
+
+I believe the authors have collected a rich data set from this study, data analysis and interpretation needs to be strengthened.
