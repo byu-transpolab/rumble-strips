@@ -132,14 +132,6 @@ moreauthors
 \usepackage[normalem]{ulem}
 \usepackage{makecell}
 \usepackage{xcolor}
-\usepackage{tabularray}
-\usepackage[normalem]{ulem}
-\usepackage{graphicx}
-\usepackage{rotating}
-\UseTblrLibrary{siunitx}
-\NewTableCommand{\tinytableDefineColor}[3]{\definecolor{#1}{#2}{#3}}
-\newcommand{\tinytableTabularrayUnderline}[1]{\underline{#1}}
-\newcommand{\tinytableTabularrayStrikeout}[1]{\sout{#1}}
 \makeatletter
 \@ifpackageloaded{bookmark}{}{\usepackage{bookmark}}
 \makeatother
@@ -190,6 +182,8 @@ moreauthors
 \ifLuaTeX
   \usepackage{selnolig}  % disable illegal ligatures
 \fi
+\usepackage[]{natbib}
+\bibliographystyle{mdpi}
 \usepackage{bookmark}
 
 \IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
@@ -1128,14 +1122,15 @@ The authors declare no conflict of interest.
 
 %\authorcontributions{For research articles with several authors, a short paragraph specifying their individual contributions must be provided. The following statements should be used ``Conceptualization, X.X. and Y.Y.; methodology, X.X.; software, X.X.; validation, X.X., Y.Y. and Z.Z.; formal analysis, X.X.; investigation, X.X.; resources, X.X.; data curation, X.X.; writing---original draft preparation, X.X.; writing---review and editing, X.X.; visualization, X.X.; supervision, X.X.; project administration, X.X.; funding acquisition, Y.Y. All authors have read and agreed to the published version of the manuscript.'', please turn to the  \href{http://img.mdpi.org/data/contributor-role-instruction.pdf}{CRediT taxonomy} for the term explanation. Authorship must be limited to those who have contributed substantially to the work~reported.}
 
-\authorcontributions{Conceptualization, G.S.M. and G.G.S.; Data
-curation, T.C. and B.H.; Formal analysis, T.C. and B.H.; Funding
-acquisition, G.S.M. and G.G.S.; Investigation, T.C. and B.H.;
-Methodology, G.S.M., T.C. and B.H.; Software, T.C.; Supervision, G.S.M.;
-Validation, T.C. and B.H.; Visualization, G.S.M. and T.C.; Writing -
-original draft, T.C. and B.H.; Writing - review \& editing, G.S.M. and
-G.G.S.. All authors have read and agreed to the published version of the
-manuscript.}
+\authorcontributions{Author roles were classified using the Contributor Role Taxonomy (CRediT; https://credit.niso.org/) as follows: \getfirst{Gregory S.}.\getfirst{Macfarlane}.:   Conceptualization, Methodology, Writing
+- review \& editing, Visualization, Supervision, Funding
+acquisition; \getfirst{Grant G.}.\getfirst{Schultz}.:   Conceptualization, Writing
+- review \& editing, Funding
+acquisition; \getfirst{Tyler}.\getfirst{Carruth}.:   Methodology, Writing
+- original draft, Software, Visualization, Validation, Formal
+analysis, Investigation, Data
+curation; \getfirst{Benjamin}.\getfirst{Hailstone}.:   Methodology, Validation, Formal
+analysis, Investigation, Data curation, Writing - original draft}
 
 
 %\funding{Please add: ``This research received no external funding'' or ``This research was funded by NAME OF FUNDER grant number XXX.'' and  and ``The APC was funded by XXX''. Check carefully that the details given are accurate and use the standard spelling of funding agency names at \url{https://search.crossref.org/funding}, any errors may affect your future funding.}
